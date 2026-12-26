@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "react-hot-toast";
+import AuthGate from "./AuthGate";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -27,7 +28,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <Toaster/>
      <div className="flex justify-center items-start min-h-screen py-5">
-      {children}
+      <AuthGate>{children}</AuthGate>
       </div>
     </body>
     </html>
