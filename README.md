@@ -4,6 +4,8 @@ Application web de suivi des revenus et des dépenses (en FCFA).
 
 **Démo en ligne : https://fullstack-expense-henna.vercel.app**
 
+<img width="662" height="445" alt="demo dépense" src="https://github.com/user-attachments/assets/22260d3a-9f15-4db8-af67-f162d21e5d85" />
+
 > Hébergement gratuit : après une période sans visite, la première connexion peut prendre environ une minute.
 
 ## Fonctionnalités
