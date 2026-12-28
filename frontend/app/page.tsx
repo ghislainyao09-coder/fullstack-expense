@@ -23,7 +23,6 @@ const getTranslations = async () => {
   try {
    const res = await api.get<translation[]>("/transactions/")
     setTranslations(res.data);
-    toast.success("Transactions chargées avec succès");
 
    } catch (error) {
     console.error("Erreur lors du chargement des transactions",error);
@@ -35,7 +34,7 @@ const getTranslations = async () => {
   try {
     await api.delete(`transactions/${id}/`)
     getTranslations ()
-    toast.success("Transactions supprimée avec succès");
+    toast.success("Transactions supprimée");
    } catch (error) {
     toast.error(
       (isAxiosError(error) && error.response?.data?.detail) || "Erreur suppression transactions"
@@ -216,7 +215,7 @@ className="input w-full"
 </div>
 
      <div className="flex flex-col gap-2">
-<label className="label">Montant(négatif-dépense,positif-revenu)</label>
+<label className="label">Montant (- pour une dépense)</label>
 <input type="number"
 name="amount"
 value={amount}
